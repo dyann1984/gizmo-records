@@ -1,0 +1,22 @@
+GIZMO RECORDS — SITIO WEB PROFESIONAL
+
+ARCHIVOS
+- index.html
+- styles.css
+- script.js
+- assets/logo-gizmo.png
+- assets/video-estudio.mp4
+
+USO
+1. Conserva todos los archivos en la misma estructura de carpetas.
+2. Abre index.html para revisar la página.
+3. Para publicarla, sube la carpeta completa a tu hosting o proyecto.
+
+DATOS QUE PUEDES CAMBIAR
+- Número de WhatsApp: busca 525635478874 en index.html.
+- Ubicación y textos: edítalos directamente en index.html.
+- Logo y video: reemplázalos conservando los mismos nombres de archivo.
+
+IMPORTANTE
+La sección de trabajos no inventa artistas ni testimonios. Está preparada para integrar
+portadas, canciones y enlaces reales cuando estén disponibles.
